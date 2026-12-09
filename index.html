@@ -40,7 +40,7 @@ footer{padding:30px 20px 24px;text-align:center;background:#153747;color:#dce7e8
   .review.reveal.is-visible:nth-child(odd),.review.reveal.is-visible:nth-child(even){transform:translate(0) rotate(0)}
   .review{transition:transform .3s ease,box-shadow .3s ease}
   .review:hover{box-shadow:0 14px 34px rgba(28,61,55,.13);transform:translateY(-4px)}
-  .review.reveal.is-visible .stars{animation:stars-arrive .8s ease .22s both}
+
   .service.reveal:nth-child(1){transform:translateY(20px) scale(.96)}
   .service.reveal:nth-child(2){transform:translateY(34px) scale(.94)}
   .service.reveal:nth-child(3){transform:translateY(20px) scale(.96)}
@@ -56,6 +56,18 @@ footer{padding:30px 20px 24px;text-align:center;background:#153747;color:#dce7e8
 @keyframes works-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 @keyframes stars-arrive{from{opacity:.35;text-shadow:0 0 0 rgba(196,154,49,0)}to{opacity:1;text-shadow:0 0 12px rgba(196,154,49,.4)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+@media(prefers-reduced-motion:no-preference){
+  html.motion-ready .review.reveal .stars span{display:inline-block;color:#cecabb;opacity:.3;transform:scale(.72);transform-origin:center}
+  html.motion-ready .review.reveal.is-visible .stars span{animation:star-light-up .34s cubic-bezier(.18,.8,.25,1.35) both}
+  html.motion-ready .review.reveal.is-visible .stars span:nth-child(1){animation-delay:0ms}
+  html.motion-ready .review.reveal.is-visible .stars span:nth-child(2){animation-delay:115ms}
+  html.motion-ready .review.reveal.is-visible .stars span:nth-child(3){animation-delay:230ms}
+  html.motion-ready .review.reveal.is-visible .stars span:nth-child(4){animation-delay:345ms}
+  html.motion-ready .review.reveal.is-visible .stars span:nth-child(5){animation-delay:460ms}
+}
+@keyframes star-light-up{0%{color:#cecabb;opacity:.3;transform:scale(.72);text-shadow:0 0 0 rgba(196,154,49,0)}65%{color:#f0cb5f;opacity:1;transform:scale(1.22);text-shadow:0 0 12px rgba(196,154,49,.62)}100%{color:#c49a31;opacity:1;transform:scale(1);text-shadow:0 0 3px rgba(196,154,49,.18)}}
 
 </style>
 </head>
@@ -90,12 +102,12 @@ footer{padding:30px 20px 24px;text-align:center;background:#153747;color:#dce7e8
 <section class="section tint"><div class="wrap">
 <div class="section-head"><div class="en">CUSTOMER VOICES</div><h2>お客様の声</h2><p>ご利用いただいたお客様から届いた<br>口コミをご紹介します。</p></div>
 <div class="review-grid">
-<article class="review"><span class="tag">家具・家電の単品運搬</span><div class="stars">★★★★★</div><blockquote>「冷蔵庫運んでました！単品だけでも快く運んでいただきました！」</blockquote></article>
-<article class="review"><span class="tag">大型家電の運搬</span><div class="stars">★★★★★</div><blockquote>「鹿児島で冷蔵庫と洗濯機・その他もろもろの運搬お願いしました。大型家電の単品でも快く引き受けてくれて助かりました！」</blockquote></article>
-<article class="review"><span class="tag">単身引越し</span><div class="stars">★★★★★</div><blockquote>「料金が他社さんより安くて、作業も丁寧なうえに、打ち解けやすく楽しく引っ越しができました！」</blockquote></article>
-<article class="review"><span class="tag">家具・家電の運搬</span><div class="stars">★★★★★</div><blockquote>「家具や家電の運搬も丁寧で、作業中も明るく話しかけてくださって緊張がほぐれました。料金も良心的でとても満足です！」</blockquote></article>
-<article class="review"><span class="tag">家具の設置</span><div class="stars">★★★★★</div><blockquote>「安い早い話しやすい！運んだ後の設置も見た目まで考えてくれました。安心してお任せする事ができて良かったです。」</blockquote></article>
-<article class="review"><span class="tag">初めての単身引越し</span><div class="stars">★★★★★</div><blockquote>「初めての依頼で少し不安でしたが、優しく丁寧に対応してくれました。質問にもきちんと答えてくれて、とても心強かったです。」</blockquote></article>
+<article class="review"><span class="tag">家具・家電の単品運搬</span><div class="stars" role="img" aria-label="5つ星評価"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></div><blockquote>「冷蔵庫運んでました！単品だけでも快く運んでいただきました！」</blockquote></article>
+<article class="review"><span class="tag">大型家電の運搬</span><div class="stars" role="img" aria-label="5つ星評価"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></div><blockquote>「鹿児島で冷蔵庫と洗濯機・その他もろもろの運搬お願いしました。大型家電の単品でも快く引き受けてくれて助かりました！」</blockquote></article>
+<article class="review"><span class="tag">単身引越し</span><div class="stars" role="img" aria-label="5つ星評価"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></div><blockquote>「料金が他社さんより安くて、作業も丁寧なうえに、打ち解けやすく楽しく引っ越しができました！」</blockquote></article>
+<article class="review"><span class="tag">家具・家電の運搬</span><div class="stars" role="img" aria-label="5つ星評価"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></div><blockquote>「家具や家電の運搬も丁寧で、作業中も明るく話しかけてくださって緊張がほぐれました。料金も良心的でとても満足です！」</blockquote></article>
+<article class="review"><span class="tag">家具の設置</span><div class="stars" role="img" aria-label="5つ星評価"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></div><blockquote>「安い早い話しやすい！運んだ後の設置も見た目まで考えてくれました。安心してお任せする事ができて良かったです。」</blockquote></article>
+<article class="review"><span class="tag">初めての単身引越し</span><div class="stars" role="img" aria-label="5つ星評価"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></div><blockquote>「初めての依頼で少し不安でしたが、優しく丁寧に対応してくれました。質問にもきちんと答えてくれて、とても心強かったです。」</blockquote></article>
 </div>
 </div></section>
 <section class="section"><div class="wrap">
